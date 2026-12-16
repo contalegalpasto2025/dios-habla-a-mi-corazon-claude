@@ -11,6 +11,9 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: dios-habla-a-mi-corazon-claude
     steps:
       - uses: actions/checkout@v4
 
@@ -22,6 +25,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
+          build-root-directory: dios-habla-a-mi-corazon-claude
 
       - name: Compilar
         run: gradle assembleDebug --no-daemon
@@ -33,11 +37,11 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Dios-habla-a-mi-corazon-APK
-          path: Dios-habla-a-mi-corazon.apk
+          path: dios-habla-a-mi-corazon-claude/Dios-habla-a-mi-corazon.apk
 
       - name: Publicar en Releases
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ github.run_number }}
           name: Dios habla a mi corazón v${{ github.run_number }}
-          files: Dios-habla-a-mi-corazon.apk
+          files: dios-habla-a-mi-corazon-claude/Dios-habla-a-mi-corazon.apk
