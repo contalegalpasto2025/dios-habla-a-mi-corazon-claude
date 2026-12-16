@@ -1,0 +1,43 @@
+name: Compilar APK
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Compilar
+        run: gradle assembleDebug --no-daemon
+
+      - name: Renombrar APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk Dios-habla-a-mi-corazon.apk
+
+      - name: Guardar APK como archivo descargable
+        uses: actions/upload-artifact@v4
+        with:
+          name: Dios-habla-a-mi-corazon-APK
+          path: Dios-habla-a-mi-corazon.apk
+
+      - name: Publicar en Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ github.run_number }}
+          name: Dios habla a mi corazón v${{ github.run_number }}
+          files: Dios-habla-a-mi-corazon.apk

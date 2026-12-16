@@ -1,0 +1,790 @@
+[
+ {
+  "i": 0,
+  "r": "Proverbios 3, 5-6",
+  "c": "fe",
+  "t": "Pon en el Señor toda tu confianza, y no te fíes de tu propia prudencia. Piensa en Él en todos tus caminos, y Él mismo dirigirá tus pasos.",
+  "x": "Antes de decidir hoy, preséntale tu camino a Dios. Él no te pide entenderlo todo, solo caminar confiado en su guía paternal.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 1,
+  "r": "Marcos 9, 23",
+  "c": "fe",
+  "t": "Si tú puedes creer, todo es posible para el que cree.",
+  "x": "La fe abre el corazón a la acción de Dios. Cuando dudes, repite con humildad: Señor, aumenta mi fe, y sigue caminando.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 2,
+  "r": "Hebreos 11, 1",
+  "c": "fe",
+  "t": "Es, pues, la fe el fundamento de las cosas que se esperan, y la convicción de las que no se ven.",
+  "x": "Creer es apoyarse en Dios aunque no veas el final. Hoy sostén tu esperanza en sus promesas, no en lo que aparenta la situación.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 3,
+  "r": "2 Corintios 5, 7",
+  "c": "fe",
+  "t": "Porque caminamos en fe, y no por vista.",
+  "x": "No necesitas ver todo el camino para dar el siguiente paso. Camina hoy con fe, sabiendo que Dios va delante de ti.",
+  "m": [
+   "incertidumbre",
+   "miedo"
+  ]
+ },
+ {
+  "i": 4,
+  "r": "Marcos 11, 24",
+  "c": "fe",
+  "t": "Todo cuanto pidiereis en la oración, creed que lo recibiréis, y se os concederá.",
+  "x": "Ora hoy con confianza de hijo. Presenta tu petición al Padre y créele, aceptando que Él responde en el tiempo y la forma que más te convienen.",
+  "m": [
+   "auxilio"
+  ]
+ },
+ {
+  "i": 5,
+  "r": "Romanos 10, 17",
+  "c": "fe",
+  "t": "Así que la fe viene del oír, y el oír por la palabra de Cristo.",
+  "x": "La fe crece escuchando a Dios. Dedica unos minutos hoy a leer su Palabra en silencio y deja que ella alimente tu confianza."
+ },
+ {
+  "i": 6,
+  "r": "Josué 1, 9",
+  "c": "fe",
+  "t": "Mira que yo te mando que te esfuerces y te animes. No temas ni te acobardes, porque el Señor Dios tuyo está contigo en cualquier parte adonde vayas.",
+  "x": "Dios no te envía solo a ningún lugar. Donde sea que vayas hoy, su presencia te acompaña; avanza con valentía serena.",
+  "m": [
+   "miedo"
+  ]
+ },
+ {
+  "i": 7,
+  "r": "Mateo 6, 26",
+  "c": "providencia",
+  "t": "Mirad las aves del cielo: no siembran, ni siegan, ni encierran en graneros, y vuestro Padre celestial las alimenta. ¿No valéis vosotros mucho más que ellas?",
+  "x": "Si el Padre cuida de las aves, cuánto más de ti. Trabaja con diligencia, pero descansa sabiendo que Dios conoce tus necesidades.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 8,
+  "r": "Mateo 6, 33",
+  "c": "providencia",
+  "t": "Buscad, pues, primeramente el reino de Dios y su justicia, y todas esas cosas se os darán por añadidura.",
+  "x": "Pon a Dios en primer lugar al comenzar el día. Cuando Él ocupa el centro, lo demás encuentra su lugar con orden y paz.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 9,
+  "r": "Filipenses 4, 19",
+  "c": "providencia",
+  "t": "Y mi Dios proveerá a todas vuestras necesidades, según sus riquezas, con magnificencia en Cristo Jesús.",
+  "x": "Dios no mide su ayuda por tus recursos, sino por sus riquezas. Presenta hoy tus necesidades con confianza, incluidas las económicas, y espera su provisión.",
+  "m": [
+   "auxilio",
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 10,
+  "r": "Mateo 6, 32",
+  "c": "providencia",
+  "t": "Vuestro Padre sabe que tenéis necesidad de todas esas cosas.",
+  "x": "Tu Padre ya conoce lo que necesitas, incluso antes de que lo pidas. Deja que esa certeza apacigüe tus preocupaciones de hoy.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 11,
+  "r": "Salmo 23 (22), 1",
+  "c": "providencia",
+  "t": "El Señor me gobierna, nada me faltará.",
+  "x": "Con Dios como pastor, nada esencial te faltará. Repite este versículo cuando sientas escasez y confía en su guía amorosa.",
+  "m": [
+   "miedo",
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 12,
+  "r": "Lucas 12, 32",
+  "c": "providencia",
+  "t": "No temas, pequeño rebaño, porque vuestro Padre ha querido daros el reino.",
+  "x": "Eres pequeño, pero amado. El Padre se complace en darte lo mejor; vive hoy sin miedo, como hijo seguro en sus manos.",
+  "m": [
+   "miedo"
+  ]
+ },
+ {
+  "i": 13,
+  "r": "Salmo 37 (36), 25",
+  "c": "providencia",
+  "t": "Fui joven y ya soy viejo, y jamás vi desamparado al justo, ni a su linaje mendigando pan.",
+  "x": "La fidelidad de Dios se comprueba con los años. Recuerda cuántas veces te ha sostenido ya, y confía en que seguirá haciéndolo.",
+  "m": [
+   "incertidumbre",
+   "gratitud"
+  ]
+ },
+ {
+  "i": 14,
+  "r": "Mateo 10, 31",
+  "c": "providencia",
+  "t": "No temáis, pues; más valéis vosotros que muchos pajarillos.",
+  "x": "Para Dios tu vida tiene un valor inmenso. Ninguna dificultad de hoy escapa a su cuidado; descansa en esa verdad.",
+  "m": [
+   "miedo"
+  ]
+ },
+ {
+  "i": 15,
+  "r": "Juan 3, 16",
+  "c": "amor",
+  "t": "Porque de tal manera amó Dios al mundo, que le dio su Hijo unigénito, para que todo el que cree en Él no perezca, sino que tenga vida eterna.",
+  "x": "Dios te ama hasta entregar a su propio Hijo. Comienza el día recordando que eres amado antes de hacer cualquier cosa.",
+  "m": [
+   "tristeza"
+  ]
+ },
+ {
+  "i": 16,
+  "r": "Jeremías 31, 3",
+  "c": "amor",
+  "t": "Con amor eterno te amé; por eso te atraje, apiadándome de ti.",
+  "x": "Su amor no empezó cuando lo buscaste: es eterno. Déjate atraer hoy por su misericordia y vuelve a Él sin temor.",
+  "m": [
+   "tristeza"
+  ]
+ },
+ {
+  "i": 17,
+  "r": "Romanos 8, 38-39",
+  "c": "amor",
+  "t": "Porque estoy cierto de que ni la muerte, ni la vida, ni los ángeles, ni los principados, ni las potestades, ni lo presente, ni lo venidero, ni la fortaleza, ni lo alto, ni lo profundo, ni otra criatura alguna podrá separarnos del amor de Dios, que está en Cristo Jesús, Señor nuestro.",
+  "x": "Nada, absolutamente nada, puede apartarte del amor de Dios. Ni tus fallas ni tus miedos tienen la última palabra sobre ti.",
+  "m": [
+   "miedo",
+   "tristeza"
+  ]
+ },
+ {
+  "i": 18,
+  "r": "1 Juan 4, 16",
+  "c": "amor",
+  "t": "Y nosotros hemos conocido y creído el amor que Dios nos tiene. Dios es caridad, y quien vive en la caridad, en Dios vive y Dios en él.",
+  "x": "Amar a los demás es permanecer en Dios. Hoy practica una obra concreta de caridad y vive unido a Él."
+ },
+ {
+  "i": 19,
+  "r": "Isaías 49, 15",
+  "c": "amor",
+  "t": "¿Puede acaso una mujer olvidarse de su niño de pecho, y no compadecerse del hijo de sus entrañas? Pues aun cuando ella lo olvidare, yo nunca me olvidaré de ti.",
+  "x": "Dios te lleva grabado en su corazón y jamás te olvida. Cuando te sientas solo, recuerda que eres su hijo querido.",
+  "m": [
+   "tristeza"
+  ]
+ },
+ {
+  "i": 20,
+  "r": "Romanos 5, 8",
+  "c": "amor",
+  "t": "Pero Dios hace brillar su caridad para con nosotros, en que, siendo aún pecadores, Cristo murió por nosotros.",
+  "x": "Cristo te amó cuando aún no lo merecías. Acude hoy a su misericordia sin vergüenza: Él siempre te recibe con los brazos abiertos.",
+  "m": [
+   "tristeza"
+  ]
+ },
+ {
+  "i": 21,
+  "r": "Lamentaciones 3, 22-23",
+  "c": "amor",
+  "t": "Las misericordias del Señor son las que nos han librado de ser consumidos, porque no se agotaron sus piedades. Cada mañana se renuevan; grande es tu fidelidad.",
+  "x": "Cada amanecer trae misericordia nueva. Agradece hoy por la fidelidad de Dios y comienza de nuevo, sin cargar el ayer.",
+  "m": [
+   "gratitud",
+   "tristeza"
+  ]
+ },
+ {
+  "i": 22,
+  "r": "Isaías 41, 10",
+  "c": "auxilio",
+  "t": "No temas, porque yo estoy contigo; no te desvíes, que yo soy tu Dios; yo te he confortado y te he socorrido, y te ha amparado la diestra de mi justo.",
+  "x": "Dios mismo te toma de la mano. Si hoy sientes miedo, no lo enfrentes solo: ponte bajo su protección y avanza.",
+  "m": [
+   "miedo",
+   "auxilio"
+  ]
+ },
+ {
+  "i": 23,
+  "r": "Salmo 121 (120), 1-2",
+  "c": "auxilio",
+  "t": "Alcé mis ojos a los montes, de donde me vendrá el auxilio. Mi auxilio viene del Señor, que hizo el cielo y la tierra.",
+  "x": "Tu ayuda no depende de las circunstancias, sino del Creador del cielo y la tierra. Levanta hoy tu mirada hacia Él.",
+  "m": [
+   "auxilio",
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 24,
+  "r": "Mateo 11, 28",
+  "c": "auxilio",
+  "t": "Venid a mí todos los que andáis agobiados con trabajos y cargas, y yo os aliviaré.",
+  "x": "Jesús te invita a descansar en Él. Entrégale hoy tus cargas, aunque no entiendas todo; Él sabe cómo aliviarte.",
+  "m": [
+   "tristeza",
+   "auxilio"
+  ]
+ },
+ {
+  "i": 25,
+  "r": "1 Pedro 5, 7",
+  "c": "auxilio",
+  "t": "Descargad en Él todas vuestras solicitudes, pues Él cuida de vosotros.",
+  "x": "Pon en manos de Dios cada preocupación económica, familiar o laboral. No tienes que sostenerlo todo; Él cuida de ti.",
+  "m": [
+   "auxilio",
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 26,
+  "r": "Salmo 27 (26), 1",
+  "c": "auxilio",
+  "t": "El Señor es mi luz y mi salud: ¿a quién temeré? El Señor es el protector de mi vida: ¿quién me hará temblar?",
+  "x": "Con Dios como luz y defensa, el miedo pierde fuerza. Enfrenta hoy lo que te inquieta recordando quién te protege.",
+  "m": [
+   "miedo"
+  ]
+ },
+ {
+  "i": 27,
+  "r": "Juan 14, 27",
+  "c": "auxilio",
+  "t": "Os dejo la paz, mi paz os doy; no os la doy yo como la da el mundo. No se turbe vuestro corazón, ni se acobarde.",
+  "x": "La paz de Cristo no depende de que todo salga bien. Pídela hoy y deja que calme tu corazón inquieto.",
+  "m": [
+   "miedo",
+   "tristeza"
+  ]
+ },
+ {
+  "i": 28,
+  "r": "Filipenses 4, 6-7",
+  "c": "auxilio",
+  "t": "No os inquietéis por cosa alguna; sino que en todo, por medio de la oración y de las súplicas con acción de gracias, sean presentadas vuestras peticiones a Dios. Y la paz de Dios, que sobrepuja todo entendimiento, guarde vuestros corazones y vuestros pensamientos en Cristo Jesús.",
+  "x": "Convierte la ansiedad en oración. Cuenta a Dios lo que te preocupa, agradece lo recibido y recibirás una paz que no se explica.",
+  "m": [
+   "auxilio",
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 29,
+  "r": "Mateo 14, 27",
+  "c": "auxilio",
+  "t": "Tened confianza: soy yo, no temáis.",
+  "x": "En medio de la tormenta, Jesús se acerca y te habla. Reconoce su voz hoy y no permitas que el miedo te hunda.",
+  "m": [
+   "miedo"
+  ]
+ },
+ {
+  "i": 30,
+  "r": "Proverbios 16, 3",
+  "c": "abandono",
+  "t": "Encomienda al Señor tus obras, y se afirmarán tus pensamientos.",
+  "x": "Antes de empezar tus proyectos, ofrécelos a Dios. Lo que se encomienda al Señor se ordena y se fortalece con su gracia.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 31,
+  "r": "Salmo 37 (36), 5",
+  "c": "abandono",
+  "t": "Encomienda al Señor tu camino, y confía en Él, que Él lo hará.",
+  "x": "Suelta el control de lo que no depende de ti. Entrega tu camino al Señor y confía en que Él actuará.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 32,
+  "r": "Lucas 22, 42",
+  "c": "abandono",
+  "t": "Padre, si quieres, aparta de mí este cáliz; pero no se haga mi voluntad, sino la tuya.",
+  "x": "Jesús nos enseña a pedir con sinceridad y a aceptar la voluntad del Padre. Haz hoy esa misma entrega confiada.",
+  "m": [
+   "tristeza",
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 33,
+  "r": "Mateo 6, 10",
+  "c": "abandono",
+  "t": "Venga tu reino; hágase tu voluntad, así en la tierra como en el cielo.",
+  "x": "Cada vez que reces el Padrenuestro, renuevas tu abandono. Pide hoy que en tu vida se cumpla lo que Dios quiere."
+ },
+ {
+  "i": 34,
+  "r": "Jeremías 29, 11",
+  "c": "abandono",
+  "t": "Yo sé los pensamientos que tengo sobre vosotros, dice el Señor: pensamientos de paz, y no de aflicción, para daros el fin que esperáis.",
+  "x": "Dios tiene planes de paz para ti, aunque hoy no los veas. Confía en su proyecto y camina con esperanza.",
+  "m": [
+   "incertidumbre",
+   "tristeza"
+  ]
+ },
+ {
+  "i": 35,
+  "r": "Isaías 55, 8-9",
+  "c": "abandono",
+  "t": "Porque mis pensamientos no son vuestros pensamientos, ni vuestros caminos son mis caminos, dice el Señor. Cuanto distan los cielos de la tierra, tanto distan mis caminos de vuestros caminos, y mis pensamientos de vuestros pensamientos.",
+  "x": "Cuando no entiendas los planes de Dios, recuerda que su mirada es más amplia que la tuya. Créele aun sin comprender.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 36,
+  "r": "Romanos 8, 28",
+  "c": "abandono",
+  "t": "Sabemos que todas las cosas cooperan al bien de los que aman a Dios, de aquellos que según su designio son llamados a ser santos.",
+  "x": "Dios puede sacar bien incluso de lo que hoy te duele. Ámalo y confía en que su designio se cumple en tu vida.",
+  "m": [
+   "incertidumbre",
+   "tristeza"
+  ]
+ },
+ {
+  "i": 37,
+  "r": "Proverbios 19, 21",
+  "c": "abandono",
+  "t": "Muchos son los pensamientos del corazón del hombre, pero prevalecerá el designio del Señor.",
+  "x": "Haz tus planes con prudencia, pero con el corazón dispuesto a aceptar los de Dios. Su voluntad siempre es el mejor camino.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 38,
+  "r": "1 Tesalonicenses 5, 16-18",
+  "c": "gracias",
+  "t": "Estad siempre alegres. Orad sin cesar. Dad gracias por todo, porque esta es la voluntad de Dios en Cristo Jesús respecto de todos vosotros.",
+  "x": "Agradecer es una forma de oración. Hoy nombra tres bendiciones concretas, tu familia, tu trabajo, tu alimento, y dale gracias a Dios.",
+  "m": [
+   "gratitud"
+  ]
+ },
+ {
+  "i": 39,
+  "r": "Salmo 118 (117), 1",
+  "c": "gracias",
+  "t": "Alabad al Señor, porque es bueno, porque es eterna su misericordia.",
+  "x": "Su misericordia no tiene fecha de vencimiento. Comienza o termina el día alabándolo por su bondad constante contigo.",
+  "m": [
+   "gratitud"
+  ]
+ },
+ {
+  "i": 40,
+  "r": "Salmo 103 (102), 2",
+  "c": "gracias",
+  "t": "Bendice, alma mía, al Señor, y no olvides ninguno de sus beneficios.",
+  "x": "Haz memoria de lo que Dios ha hecho por ti. Un corazón agradecido reconoce sus beneficios y crece en confianza.",
+  "m": [
+   "gratitud"
+  ]
+ },
+ {
+  "i": 41,
+  "r": "Colosenses 3, 17",
+  "c": "gracias",
+  "t": "Todo cuanto hagáis, de palabra o de obra, hacedlo todo en nombre del Señor Jesús, dando gracias por Él a Dios Padre.",
+  "x": "Ofrece tu trabajo de hoy con gratitud. Hecho en nombre de Jesús, hasta lo más sencillo se convierte en alabanza.",
+  "m": [
+   "gratitud"
+  ]
+ },
+ {
+  "i": 42,
+  "r": "Santiago 1, 17",
+  "c": "gracias",
+  "t": "Toda dádiva buena y todo don perfecto viene de arriba, descendiendo del Padre de las luces.",
+  "x": "Todo lo bueno que tienes es don de Dios. Reconócelo con humildad y da gracias por cada regalo recibido hoy.",
+  "m": [
+   "gratitud"
+  ]
+ },
+ {
+  "i": 43,
+  "r": "Colosenses 3, 15",
+  "c": "gracias",
+  "t": "Y la paz de Cristo, a la cual fuisteis llamados en un solo cuerpo, triunfe en vuestros corazones; y sed agradecidos.",
+  "x": "La gratitud protege la paz del corazón. Antes de dormir, agradece a Cristo por el día vivido, incluso por sus dificultades.",
+  "m": [
+   "gratitud"
+  ]
+ },
+ {
+  "i": 44,
+  "r": "Deuteronomio 8, 10",
+  "c": "gracias",
+  "t": "Cuando hubieres comido y te hubieres saciado, bendecirás al Señor Dios tuyo por la tierra excelente que te dio.",
+  "x": "Bendice a Dios por el pan de cada día. Dar gracias antes y después de comer te recuerda de dónde viene todo.",
+  "m": [
+   "gratitud"
+  ]
+ },
+ {
+  "i": 45,
+  "r": "Efesios 5, 20",
+  "c": "gracias",
+  "t": "Dando siempre gracias por todo a Dios Padre, en nombre de nuestro Señor Jesucristo.",
+  "x": "Aprende a agradecer en toda circunstancia. Un corazón que da gracias siempre encuentra motivos para confiar en el Padre.",
+  "m": [
+   "gratitud"
+  ]
+ },
+ {
+  "i": 46,
+  "r": "Filipenses 4, 13",
+  "c": "fortaleza",
+  "t": "Todo lo puedo en Aquel que me conforta.",
+  "x": "No luchas con tus solas fuerzas. Hoy, ante la tentación o el cansancio, apóyate en Cristo, que te fortalece.",
+  "m": [
+   "auxilio"
+  ]
+ },
+ {
+  "i": 47,
+  "r": "2 Corintios 12, 9",
+  "c": "fortaleza",
+  "t": "Bástate mi gracia; porque mi poder se perfecciona en la flaqueza.",
+  "x": "Tu debilidad no es obstáculo para Dios. Preséntale hoy tus caídas y hábitos difíciles, y deja que su gracia te sostenga.",
+  "m": [
+   "tristeza",
+   "auxilio"
+  ]
+ },
+ {
+  "i": 48,
+  "r": "1 Corintios 10, 13",
+  "c": "fortaleza",
+  "t": "Fiel es Dios, el cual no permitirá que seáis tentados más de lo que podéis, antes dará con la tentación el éxito feliz, para que podáis sosteneros.",
+  "x": "Dios conoce tu límite y nunca te deja sin salida. Cuando llegue la tentación, recurre a Él y resiste confiado.",
+  "m": [
+   "auxilio"
+  ]
+ },
+ {
+  "i": 49,
+  "r": "Gálatas 6, 9",
+  "c": "fortaleza",
+  "t": "No nos cansemos de hacer el bien, porque a su tiempo cosecharemos sin desfallecer.",
+  "x": "La perseverancia da fruto a su tiempo. No te desanimes si no ves resultados; sigue haciendo el bien con constancia.",
+  "m": [
+   "tristeza"
+  ]
+ },
+ {
+  "i": 50,
+  "r": "Isaías 40, 31",
+  "c": "fortaleza",
+  "t": "Los que esperan en el Señor renovarán sus fuerzas, tomarán alas como de águila, correrán sin fatigarse, caminarán sin desfallecer.",
+  "x": "Esperar en Dios renueva el ánimo. Si estás agotado, detente un momento a orar y recibe de Él fuerzas nuevas.",
+  "m": [
+   "tristeza",
+   "auxilio"
+  ]
+ },
+ {
+  "i": 51,
+  "r": "2 Timoteo 1, 7",
+  "c": "fortaleza",
+  "t": "Porque no nos ha dado Dios espíritu de timidez, sino de fortaleza, de amor y de templanza.",
+  "x": "El Espíritu te da valentía, amor y dominio propio. Hoy actúa desde esa fuerza y no desde el miedo.",
+  "m": [
+   "miedo"
+  ]
+ },
+ {
+  "i": 52,
+  "r": "Mateo 26, 41",
+  "c": "fortaleza",
+  "t": "Velad y orad para que no caigáis en la tentación; el espíritu a la verdad está pronto, mas la carne es flaca.",
+  "x": "La oración es tu mejor defensa. Reconoce tu fragilidad, vela sobre ti y pide a Dios la fuerza para vencer.",
+  "m": [
+   "auxilio"
+  ]
+ },
+ {
+  "i": 53,
+  "r": "Santiago 4, 7",
+  "c": "fortaleza",
+  "t": "Sujetaos, pues, a Dios; resistid al diablo, y él huirá de vosotros.",
+  "x": "Someterte a Dios es el primer paso para vencer. Resiste con firmeza lo que te aparta de Él y confía en su victoria.",
+  "m": [
+   "auxilio"
+  ]
+ },
+ {
+  "i": 54,
+  "r": "Lucas 1, 28",
+  "c": "maria",
+  "t": "Dios te salve, llena de gracia: el Señor es contigo; bendita tú eres entre todas las mujeres.",
+  "x": "María fue saludada como llena de gracia por Dios mismo. Acude hoy a ella para aprender a vivir abierto a la gracia."
+ },
+ {
+  "i": 55,
+  "r": "Lucas 1, 38",
+  "c": "maria",
+  "t": "He aquí la esclava del Señor, hágase en mí según tu palabra.",
+  "x": "El sí de María es modelo de entrega total. Repite hoy con ella tu propio sí a lo que Dios te pida.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 56,
+  "r": "Lucas 1, 45",
+  "c": "maria",
+  "t": "Bienaventurada tú que has creído, porque se cumplirán las cosas que se te han dicho de parte del Señor.",
+  "x": "María es feliz porque creyó. Imita su fe: lo que Dios promete, tarde o temprano, se cumple.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 57,
+  "r": "Lucas 1, 46-47",
+  "c": "maria",
+  "t": "Mi alma glorifica al Señor, y mi espíritu se llena de júbilo en Dios, mi Salvador.",
+  "x": "El Magníficat es la oración de un corazón agradecido. Hazla tuya hoy y alaba a Dios por sus obras en tu vida.",
+  "m": [
+   "gratitud"
+  ]
+ },
+ {
+  "i": 58,
+  "r": "Lucas 2, 19",
+  "c": "maria",
+  "t": "María conservaba todas estas cosas, meditándolas en su corazón.",
+  "x": "María guardaba y meditaba lo que Dios hacía. Dedica hoy un momento de silencio para reflexionar su obra en tu vida.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 59,
+  "r": "Juan 2, 5",
+  "c": "maria",
+  "t": "Su madre dijo a los sirvientes: Haced lo que Él os dijere.",
+  "x": "El consejo de María siempre conduce a Jesús. Pregúntale hoy qué te pide y hazlo con confianza.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 60,
+  "r": "Juan 19, 26-27",
+  "c": "maria",
+  "t": "Jesús, viendo a su madre y al discípulo que amaba, que estaba allí, dijo a su madre: Mujer, ahí tienes a tu hijo. Después dijo al discípulo: Ahí tienes a tu madre. Y desde aquella hora el discípulo la recibió en su casa.",
+  "x": "Jesús te entrega a su Madre. Recíbela en tu casa y en tu corazón, y acude a ella como a una madre en la dificultad.",
+  "m": [
+   "tristeza",
+   "auxilio"
+  ]
+ },
+ {
+  "i": 61,
+  "r": "Hechos 1, 14",
+  "c": "maria",
+  "t": "Todos éstos perseveraban unánimes en la oración, con las mujeres, y María la madre de Jesús.",
+  "x": "María acompañó a la Iglesia naciente en oración. Perseverar rezando en familia y en comunidad es seguir su ejemplo."
+ },
+ {
+  "i": 62,
+  "r": "Gálatas 4, 4",
+  "c": "maria",
+  "t": "Pero cuando vino la plenitud del tiempo, envió Dios a su Hijo, nacido de mujer.",
+  "x": "Dios quiso que su Hijo naciera de María. Agradece hoy a Dios el don de la Madre que nos dio.",
+  "m": [
+   "gratitud"
+  ],
+  "d": 1
+ },
+ {
+  "i": 63,
+  "r": "Mateo 1, 19",
+  "c": "jose",
+  "t": "José, su esposo, como era justo y no quería infamarla, resolvió repudiarla secretamente.",
+  "x": "José actuó con justicia y delicadeza ante lo que no entendía. Pide hoy prudencia y misericordia ante situaciones que te superan.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 64,
+  "r": "Mateo 1, 20",
+  "c": "jose",
+  "t": "José, hijo de David, no temas recibir a María tu esposa, porque lo que en ella se ha engendrado es obra del Espíritu Santo.",
+  "x": "Dios le pidió a José no temer. Cuando tu futuro parezca incierto, recuerda que Él también te dice: no temas.",
+  "m": [
+   "miedo",
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 65,
+  "r": "Mateo 1, 24",
+  "c": "jose",
+  "t": "Despertando José del sueño, hizo como el ángel del Señor le había mandado, y recibió a su esposa.",
+  "x": "San José obedeció al instante y sin discutir. Pide su ayuda para responder con prontitud a lo que Dios te inspire."
+ },
+ {
+  "i": 66,
+  "r": "Mateo 2, 13",
+  "c": "jose",
+  "t": "Un ángel del Señor se apareció en sueños a José, y le dijo: Levántate, toma al niño y a su madre, y huye a Egipto, y estáte allí hasta que yo te diga.",
+  "x": "José protegió a la Sagrada Familia en el peligro. Confía a su cuidado a tu propia familia, tu casa y tu trabajo.",
+  "m": [
+   "miedo",
+   "auxilio"
+  ]
+ },
+ {
+  "i": 67,
+  "r": "Mateo 2, 14",
+  "c": "jose",
+  "t": "Levantándose él, tomó de noche al niño y a su madre, y se retiró a Egipto.",
+  "x": "José no esperó a la mañana para obedecer. Su fe se hizo acción inmediata, silenciosa y generosa por los suyos."
+ },
+ {
+  "i": 68,
+  "r": "Mateo 2, 21",
+  "c": "jose",
+  "t": "El cual, levantándose, tomó al niño y a su madre, y se fue a tierra de Israel.",
+  "x": "San José confió en Dios en el exilio y en el regreso. Pídele que te enseñe a seguir el rumbo que Dios marca.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 69,
+  "r": "Lucas 2, 16",
+  "c": "jose",
+  "t": "Fueron presurosos, y hallaron a María y a José, y al niño acostado en el pesebre.",
+  "x": "Junto al pesebre estaba José, humilde y en silencio. Aprende de él a servir sin buscar protagonismo."
+ },
+ {
+  "i": 70,
+  "r": "Lucas 2, 51",
+  "c": "jose",
+  "t": "Y bajó con ellos, y vino a Nazaret, y les estaba sujeto.",
+  "x": "Jesús vivió sujeto a José y a María en Nazaret. Honra el hogar y la obediencia sencilla de la vida cotidiana.",
+  "d": 1
+ },
+ {
+  "i": 71,
+  "r": "Mateo 13, 55",
+  "c": "jose",
+  "t": "¿No es éste el hijo del carpintero?",
+  "x": "Jesús fue conocido como hijo del carpintero. Ofrece tu trabajo diario con la humildad de san José y hazlo para Dios.",
+  "m": [
+   "gratitud"
+  ],
+  "d": 1
+ },
+ {
+  "i": 72,
+  "r": "Santiago 1, 5",
+  "c": "sabiduria",
+  "t": "Y si alguno de vosotros necesita sabiduría, pídala a Dios, que da a todos copiosamente, y no zahiere, y se le dará.",
+  "x": "Antes de tomar una decisión importante, pide sabiduría a Dios. Él la da con generosidad y sin reproches.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 73,
+  "r": "Proverbios 2, 6",
+  "c": "sabiduria",
+  "t": "Porque el Señor da la sabiduría, y de su boca procede la prudencia y la ciencia.",
+  "x": "La verdadera sabiduría viene de Dios. Escucha su voz en la oración antes de decidir sobre tus proyectos y relaciones.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 74,
+  "r": "Salmo 119 (118), 105",
+  "c": "sabiduria",
+  "t": "Lámpara es tu palabra para mis pasos, y luz para mis senderos.",
+  "x": "La Palabra de Dios ilumina el siguiente paso. Léela cada día para saber cómo vivir, trabajar y decidir.",
+  "m": [
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 75,
+  "r": "Colosenses 3, 23",
+  "c": "sabiduria",
+  "t": "Cualquiera cosa que hagáis, hacedla de corazón, como para el Señor y no para los hombres.",
+  "x": "Trabaja hoy como para el Señor. Con honradez y esmero, tu labor se convierte en servicio y en camino de santidad."
+ },
+ {
+  "i": 76,
+  "r": "Mateo 7, 7",
+  "c": "sabiduria",
+  "t": "Pedid, y se os dará; buscad, y hallaréis; llamad, y se os abrirá.",
+  "x": "Insiste en la oración con perseverancia. Dios escucha al que pide, busca y llama, y responde con lo que más conviene.",
+  "m": [
+   "auxilio",
+   "incertidumbre"
+  ]
+ },
+ {
+  "i": 77,
+  "r": "Proverbios 9, 10",
+  "c": "sabiduria",
+  "t": "El principio de la sabiduría es el temor del Señor, y la ciencia de los santos es la prudencia.",
+  "x": "Respetar y amar a Dios es el comienzo de todo buen criterio. Hoy decide con prudencia, buscando agradarle a Él."
+ },
+ {
+  "i": 78,
+  "r": "Miqueas 6, 8",
+  "c": "sabiduria",
+  "t": "Hombre, ya se te ha declarado lo que es bueno, y lo que el Señor pide de ti: practicar la justicia, amar la misericordia y caminar solícito con tu Dios.",
+  "x": "Dios resume lo que espera de ti: justicia, misericordia y humildad. Haz de esas tres actitudes tu brújula diaria."
+ },
+ {
+  "i": 79,
+  "r": "Romanos 12, 2",
+  "c": "sabiduria",
+  "t": "Y no queráis conformaros con este siglo; antes transformaos con la renovación de vuestro espíritu, para conocer cuál es la voluntad de Dios, buena, agradable y perfecta.",
+  "x": "No te amoldes a la mentalidad del mundo. Renueva tu mente con la oración y descubrirás lo que Dios quiere para ti.",
+  "m": [
+   "incertidumbre"
+  ]
+ }
+]

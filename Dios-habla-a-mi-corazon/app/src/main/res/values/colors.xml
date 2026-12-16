@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#0F1B33</color>
+    <color name="on_gold">#0F1B33</color>
+    <color name="gold">#A9822F</color>
+    <color name="text_primary">#1B2A4A</color>
+    <color name="text_secondary">#5B6780</color>
+    <color name="bg_top">#FBF6EA</color>
+    <color name="bg_bottom">#E6ECF6</color>
+    <color name="glass_start">#EBFFFFFF</color>
+    <color name="glass_end">#DEF6EBD0</color>
+    <color name="glass_sheen">#59FFFFFF</color>
+    <color name="glass_stroke">#B3FFFFFF</color>
+    <color name="pill_bg">#2ECDA94F</color>
+</resources>

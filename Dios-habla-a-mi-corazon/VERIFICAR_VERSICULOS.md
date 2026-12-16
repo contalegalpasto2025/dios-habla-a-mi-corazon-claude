@@ -1,0 +1,84 @@
+# Lista para verificar contra tu Biblia Torres Amat
+
+Cada texto está basado en Torres Amat pero escrito sin acceso a una edición digital oficial. Compara una por una (o una muestra) con tu Biblia y corrige en `app/src/main/assets/versiculos.json` si algo difiere. La numeración es la moderna; en los Salmos va entre paréntesis la de la Vulgata.
+
+- **Proverbios 3, 5-6** — Pon en el Señor toda tu confianza, y no te fíes de tu propia prudencia. Piensa en Él en todos tus caminos, y Él mismo dirigirá tus pasos.
+- **Marcos 9, 23** — Si tú puedes creer, todo es posible para el que cree.
+- **Hebreos 11, 1** — Es, pues, la fe el fundamento de las cosas que se esperan, y la convicción de las que no se ven.
+- **2 Corintios 5, 7** — Porque caminamos en fe, y no por vista.
+- **Marcos 11, 24** — Todo cuanto pidiereis en la oración, creed que lo recibiréis, y se os concederá.
+- **Romanos 10, 17** — Así que la fe viene del oír, y el oír por la palabra de Cristo.
+- **Josué 1, 9** — Mira que yo te mando que te esfuerces y te animes. No temas ni te acobardes, porque el Señor Dios tuyo está contigo en cualquier parte adonde vayas.
+- **Mateo 6, 26** — Mirad las aves del cielo: no siembran, ni siegan, ni encierran en graneros, y vuestro Padre celestial las alimenta. ¿No valéis vosotros mucho más que ellas?
+- **Mateo 6, 33** — Buscad, pues, primeramente el reino de Dios y su justicia, y todas esas cosas se os darán por añadidura.
+- **Filipenses 4, 19** — Y mi Dios proveerá a todas vuestras necesidades, según sus riquezas, con magnificencia en Cristo Jesús.
+- **Mateo 6, 32** — Vuestro Padre sabe que tenéis necesidad de todas esas cosas.
+- **Salmo 23 (22), 1** — El Señor me gobierna, nada me faltará.
+- **Lucas 12, 32** — No temas, pequeño rebaño, porque vuestro Padre ha querido daros el reino.
+- **Salmo 37 (36), 25** — Fui joven y ya soy viejo, y jamás vi desamparado al justo, ni a su linaje mendigando pan.
+- **Mateo 10, 31** — No temáis, pues; más valéis vosotros que muchos pajarillos.
+- **Juan 3, 16** — Porque de tal manera amó Dios al mundo, que le dio su Hijo unigénito, para que todo el que cree en Él no perezca, sino que tenga vida eterna.
+- **Jeremías 31, 3** — Con amor eterno te amé; por eso te atraje, apiadándome de ti.
+- **Romanos 8, 38-39** — Porque estoy cierto de que ni la muerte, ni la vida, ni los ángeles, ni los principados, ni las potestades, ni lo presente, ni lo venidero, ni la fortaleza, ni lo alto, ni lo profundo, ni otra criatura alguna podrá separarnos del amor de Dios, que está en Cristo Jesús, Señor nuestro.
+- **1 Juan 4, 16** — Y nosotros hemos conocido y creído el amor que Dios nos tiene. Dios es caridad, y quien vive en la caridad, en Dios vive y Dios en él.
+- **Isaías 49, 15** — ¿Puede acaso una mujer olvidarse de su niño de pecho, y no compadecerse del hijo de sus entrañas? Pues aun cuando ella lo olvidare, yo nunca me olvidaré de ti.
+- **Romanos 5, 8** — Pero Dios hace brillar su caridad para con nosotros, en que, siendo aún pecadores, Cristo murió por nosotros.
+- **Lamentaciones 3, 22-23** — Las misericordias del Señor son las que nos han librado de ser consumidos, porque no se agotaron sus piedades. Cada mañana se renuevan; grande es tu fidelidad.
+- **Isaías 41, 10** — No temas, porque yo estoy contigo; no te desvíes, que yo soy tu Dios; yo te he confortado y te he socorrido, y te ha amparado la diestra de mi justo.
+- **Salmo 121 (120), 1-2** — Alcé mis ojos a los montes, de donde me vendrá el auxilio. Mi auxilio viene del Señor, que hizo el cielo y la tierra.
+- **Mateo 11, 28** — Venid a mí todos los que andáis agobiados con trabajos y cargas, y yo os aliviaré.
+- **1 Pedro 5, 7** — Descargad en Él todas vuestras solicitudes, pues Él cuida de vosotros.
+- **Salmo 27 (26), 1** — El Señor es mi luz y mi salud: ¿a quién temeré? El Señor es el protector de mi vida: ¿quién me hará temblar?
+- **Juan 14, 27** — Os dejo la paz, mi paz os doy; no os la doy yo como la da el mundo. No se turbe vuestro corazón, ni se acobarde.
+- **Filipenses 4, 6-7** — No os inquietéis por cosa alguna; sino que en todo, por medio de la oración y de las súplicas con acción de gracias, sean presentadas vuestras peticiones a Dios. Y la paz de Dios, que sobrepuja todo entendimiento, guarde vuestros corazones y vuestros pensamientos en Cristo Jesús.
+- **Mateo 14, 27** — Tened confianza: soy yo, no temáis.
+- **Proverbios 16, 3** — Encomienda al Señor tus obras, y se afirmarán tus pensamientos.
+- **Salmo 37 (36), 5** — Encomienda al Señor tu camino, y confía en Él, que Él lo hará.
+- **Lucas 22, 42** — Padre, si quieres, aparta de mí este cáliz; pero no se haga mi voluntad, sino la tuya.
+- **Mateo 6, 10** — Venga tu reino; hágase tu voluntad, así en la tierra como en el cielo.
+- **Jeremías 29, 11** — Yo sé los pensamientos que tengo sobre vosotros, dice el Señor: pensamientos de paz, y no de aflicción, para daros el fin que esperáis.
+- **Isaías 55, 8-9** — Porque mis pensamientos no son vuestros pensamientos, ni vuestros caminos son mis caminos, dice el Señor. Cuanto distan los cielos de la tierra, tanto distan mis caminos de vuestros caminos, y mis pensamientos de vuestros pensamientos.
+- **Romanos 8, 28** — Sabemos que todas las cosas cooperan al bien de los que aman a Dios, de aquellos que según su designio son llamados a ser santos.
+- **Proverbios 19, 21** — Muchos son los pensamientos del corazón del hombre, pero prevalecerá el designio del Señor.
+- **1 Tesalonicenses 5, 16-18** — Estad siempre alegres. Orad sin cesar. Dad gracias por todo, porque esta es la voluntad de Dios en Cristo Jesús respecto de todos vosotros.
+- **Salmo 118 (117), 1** — Alabad al Señor, porque es bueno, porque es eterna su misericordia.
+- **Salmo 103 (102), 2** — Bendice, alma mía, al Señor, y no olvides ninguno de sus beneficios.
+- **Colosenses 3, 17** — Todo cuanto hagáis, de palabra o de obra, hacedlo todo en nombre del Señor Jesús, dando gracias por Él a Dios Padre.
+- **Santiago 1, 17** — Toda dádiva buena y todo don perfecto viene de arriba, descendiendo del Padre de las luces.
+- **Colosenses 3, 15** — Y la paz de Cristo, a la cual fuisteis llamados en un solo cuerpo, triunfe en vuestros corazones; y sed agradecidos.
+- **Deuteronomio 8, 10** — Cuando hubieres comido y te hubieres saciado, bendecirás al Señor Dios tuyo por la tierra excelente que te dio.
+- **Efesios 5, 20** — Dando siempre gracias por todo a Dios Padre, en nombre de nuestro Señor Jesucristo.
+- **Filipenses 4, 13** — Todo lo puedo en Aquel que me conforta.
+- **2 Corintios 12, 9** — Bástate mi gracia; porque mi poder se perfecciona en la flaqueza.
+- **1 Corintios 10, 13** — Fiel es Dios, el cual no permitirá que seáis tentados más de lo que podéis, antes dará con la tentación el éxito feliz, para que podáis sosteneros.
+- **Gálatas 6, 9** — No nos cansemos de hacer el bien, porque a su tiempo cosecharemos sin desfallecer.
+- **Isaías 40, 31** — Los que esperan en el Señor renovarán sus fuerzas, tomarán alas como de águila, correrán sin fatigarse, caminarán sin desfallecer.
+- **2 Timoteo 1, 7** — Porque no nos ha dado Dios espíritu de timidez, sino de fortaleza, de amor y de templanza.
+- **Mateo 26, 41** — Velad y orad para que no caigáis en la tentación; el espíritu a la verdad está pronto, mas la carne es flaca.
+- **Santiago 4, 7** — Sujetaos, pues, a Dios; resistid al diablo, y él huirá de vosotros.
+- **Lucas 1, 28** — Dios te salve, llena de gracia: el Señor es contigo; bendita tú eres entre todas las mujeres.
+- **Lucas 1, 38** — He aquí la esclava del Señor, hágase en mí según tu palabra.
+- **Lucas 1, 45** — Bienaventurada tú que has creído, porque se cumplirán las cosas que se te han dicho de parte del Señor.
+- **Lucas 1, 46-47** — Mi alma glorifica al Señor, y mi espíritu se llena de júbilo en Dios, mi Salvador.
+- **Lucas 2, 19** — María conservaba todas estas cosas, meditándolas en su corazón.
+- **Juan 2, 5** — Su madre dijo a los sirvientes: Haced lo que Él os dijere.
+- **Juan 19, 26-27** — Jesús, viendo a su madre y al discípulo que amaba, que estaba allí, dijo a su madre: Mujer, ahí tienes a tu hijo. Después dijo al discípulo: Ahí tienes a tu madre. Y desde aquella hora el discípulo la recibió en su casa.
+- **Hechos 1, 14** — Todos éstos perseveraban unánimes en la oración, con las mujeres, y María la madre de Jesús.
+- **Gálatas 4, 4** — Pero cuando vino la plenitud del tiempo, envió Dios a su Hijo, nacido de mujer.
+- **Mateo 1, 19** — José, su esposo, como era justo y no quería infamarla, resolvió repudiarla secretamente.
+- **Mateo 1, 20** — José, hijo de David, no temas recibir a María tu esposa, porque lo que en ella se ha engendrado es obra del Espíritu Santo.
+- **Mateo 1, 24** — Despertando José del sueño, hizo como el ángel del Señor le había mandado, y recibió a su esposa.
+- **Mateo 2, 13** — Un ángel del Señor se apareció en sueños a José, y le dijo: Levántate, toma al niño y a su madre, y huye a Egipto, y estáte allí hasta que yo te diga.
+- **Mateo 2, 14** — Levantándose él, tomó de noche al niño y a su madre, y se retiró a Egipto.
+- **Mateo 2, 21** — El cual, levantándose, tomó al niño y a su madre, y se fue a tierra de Israel.
+- **Lucas 2, 16** — Fueron presurosos, y hallaron a María y a José, y al niño acostado en el pesebre.
+- **Lucas 2, 51** — Y bajó con ellos, y vino a Nazaret, y les estaba sujeto.
+- **Mateo 13, 55** — ¿No es éste el hijo del carpintero?
+- **Santiago 1, 5** — Y si alguno de vosotros necesita sabiduría, pídala a Dios, que da a todos copiosamente, y no zahiere, y se le dará.
+- **Proverbios 2, 6** — Porque el Señor da la sabiduría, y de su boca procede la prudencia y la ciencia.
+- **Salmo 119 (118), 105** — Lámpara es tu palabra para mis pasos, y luz para mis senderos.
+- **Colosenses 3, 23** — Cualquiera cosa que hagáis, hacedla de corazón, como para el Señor y no para los hombres.
+- **Mateo 7, 7** — Pedid, y se os dará; buscad, y hallaréis; llamad, y se os abrirá.
+- **Proverbios 9, 10** — El principio de la sabiduría es el temor del Señor, y la ciencia de los santos es la prudencia.
+- **Miqueas 6, 8** — Hombre, ya se te ha declarado lo que es bueno, y lo que el Señor pide de ti: practicar la justicia, amar la misericordia y caminar solícito con tu Dios.
+- **Romanos 12, 2** — Y no queráis conformaros con este siglo; antes transformaos con la renovación de vuestro espíritu, para conocer cuál es la voluntad de Dios, buena, agradable y perfecta.
