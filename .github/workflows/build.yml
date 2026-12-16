@@ -11,11 +11,18 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: dios-habla-a-mi-corazon-claude
     steps:
       - uses: actions/checkout@v4
+
+      - name: Localizar proyecto
+        run: |
+          f=$(find . -name settings.gradle.kts | head -n 1)
+          if [ -z "$f" ]; then
+            echo "NO SE ENCONTRÓ settings.gradle.kts. Archivos del repositorio:"
+            ls -R | head -60
+            exit 1
+          fi
+          echo "PROJECT_DIR=$(dirname "$f")" >> $GITHUB_ENV
 
       - uses: actions/setup-java@v4
         with:
@@ -25,23 +32,24 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.7'
-          build-root-directory: dios-habla-a-mi-corazon-claude
 
       - name: Compilar
+        working-directory: ${{ env.PROJECT_DIR }}
         run: gradle assembleDebug --no-daemon
 
       - name: Renombrar APK
+        working-directory: ${{ env.PROJECT_DIR }}
         run: cp app/build/outputs/apk/debug/app-debug.apk Dios-habla-a-mi-corazon.apk
 
       - name: Guardar APK como archivo descargable
         uses: actions/upload-artifact@v4
         with:
           name: Dios-habla-a-mi-corazon-APK
-          path: dios-habla-a-mi-corazon-claude/Dios-habla-a-mi-corazon.apk
+          path: ${{ env.PROJECT_DIR }}/Dios-habla-a-mi-corazon.apk
 
       - name: Publicar en Releases
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ github.run_number }}
           name: Dios habla a mi corazón v${{ github.run_number }}
-          files: dios-habla-a-mi-corazon-claude/Dios-habla-a-mi-corazon.apk
+          files: ${{ env.PROJECT_DIR }}/Dios-habla-a-mi-corazon.apk
